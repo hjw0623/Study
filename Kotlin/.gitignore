@@ -1,0 +1,14 @@
+# Kotlin / JVM
+*.class
+*.jar
+*.war
+*.log
+build/
+out/
+.idea/
+*.iml
+.gradle/
+
+# OS
+.DS_Store
+Thumbs.db
